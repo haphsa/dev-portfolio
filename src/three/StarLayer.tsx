@@ -23,6 +23,7 @@ export function StarLayer({ scope, onError }: { scope: string; onError: (m: stri
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.autoClear = false;
+    const coarsePointer = window.matchMedia('(pointer: coarse)').matches;
     const scene = new THREE.Scene();
     scene.environment = chromeEnvironment(renderer);
     const violet = new THREE.DirectionalLight('#8b5cf6', 1.4);
@@ -95,11 +96,11 @@ export function StarLayer({ scope, onError }: { scope: string; onError: (m: stri
         s.boost += ((hot && !reducedMotion ? 1 : 0) - s.boost) * 0.08;
         if (hot && !reducedMotion) s.spin += s.boost * (isNav ? 0.085 : 0.035);
         else s.spin += (Math.round(s.spin / TURN) * TURN - s.spin) * 0.06;
-        const move = reducedMotion ? 0 : 1;
+        const move = reducedMotion || coarsePointer ? 0 : 1;
         const px = (dx / window.innerWidth) * move, py = (dy / window.innerHeight) * move;
         const phase = i * 1.7;
         const [rx, ry, rz] = (el.dataset.rot || (kind === 'big' ? '-0.12,-0.42,0.28' : '-0.08,0.25,0')).split(',').map(Number);
-        const float = Math.sin(t * 0.8 + phase) * (isNav ? 2 : 6);
+        const float = coarsePointer ? 0 : Math.sin(t * 0.8 + phase) * (isNav ? 2 : 6);
         s.mesh.position.set(cx + px * (isNav ? 5 : 14), -(cy + float + py * (isNav ? 4 : 8)), 0);
         s.mesh.scale.setScalar(Math.min(r.width, r.height) * (1 + s.boost * (isNav ? 0.18 : 0.07)));
         s.mesh.rotation.set(
