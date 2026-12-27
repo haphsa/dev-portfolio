@@ -126,10 +126,11 @@ export const tileCss = `
 .compact .xp{width:100%;border:0;padding:6cqh 6cqw;font-size:clamp(10px,min(6cqw,7.5cqh),17px)}
 .compact .xp-title{font-size:min(10cqw,13cqh)}
 .compact .xp-title .sparkle,.compact .xp-side,.compact .legal,.compact .s3{display:none}
-.compact .contact-title{left:4cqw;top:10cqh;font-size:min(6.4cqw,17cqh)}
+.compact .contact-title{left:4cqw;top:7cqh;font-size:min(5.2cqw,12.5cqh)}
 .compact .contact-sub{display:none}
-.compact .contact-row{left:4cqw;right:4cqw;bottom:8cqh;font-size:12px;gap:12px;flex-wrap:wrap}
-.compact .contact-row .link{padding:10px 0}
+.compact .contact-row{left:4cqw;right:4cqw;bottom:4cqh;font-size:11px;gap:6px 8px;flex-wrap:wrap}
+.compact .contact-row .link{padding:4px 0}
+.compact .contact-row .pill{padding:.42em .75em}
 .compact .ribbons{opacity:.75}
 .compact .preview{font-size:11px;padding:7px 10px}
 .compact .t-tech .preview span,.compact .t-experience .preview span{display:none}
