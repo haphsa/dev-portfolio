@@ -51,7 +51,7 @@ export const starCss = `
 .compact .t-about .portrait{width:56cqw}
 .compact .about-copy{left:60cqw;right:2cqw;top:19cqh}
 .compact .about-copy h2{font-size:min(7cqw,12cqh)}
-.compact .about-copy p,.compact .t-about .preview{display:none}
+.compact .about-copy p{display:none}
 .compact .about-copy .pill{margin-top:14px;font-size:12px}
 .compact .hero-star{left:64cqw;top:36cqh}
 .compact .tech-star{right:2cqw;top:36cqh;width:min(38cqw,54cqh);height:min(38cqw,54cqh)}
