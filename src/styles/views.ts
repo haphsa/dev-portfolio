@@ -41,10 +41,13 @@ export const viewCss = `
 .case-visual .time-web-art img{object-fit:cover;object-position:top center}
 .case-visual.time-visual{grid-template-columns:minmax(0,1fr)}
 .time-visual .time-web-figure{width:min(100%,1100px);justify-self:center}
+.p-fashion3d .case-visual.fashion3d-visual{grid-template-columns:minmax(0,1fr)}
+.fashion3d-visual>figure{width:min(100%,800px);justify-self:center}
 .p-krow8 .case-visual.krow8-visual{grid-template-columns:minmax(0,1fr)}
 .krow8-visual>figure{width:min(100%,800px);justify-self:center}
 .case-visual figure>.krow8-demo-art{height:auto;aspect-ratio:800/376;border:0}
 .case-visual .krow8-demo-art img{object-fit:contain;object-position:center}
+.case-visual figure.time-web-figure>.time-web-art,.case-visual figure>.krow8-demo-art{border:1px solid var(--line);background:radial-gradient(ellipse at 60% 50%,rgba(124,77,255,.3),transparent 68%)}
 .case-visual figcaption{font-size:12px;color:var(--muted)}
 .contribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 .contribution-grid h4{font:500 19px var(--display);margin-bottom:10px}
@@ -127,6 +130,9 @@ export const viewCss = `
 .case,.about-view,.intro-view,.role{grid-template-columns:minmax(0,1fr)}
 .case>*{grid-column:1/-1}
 .case-visual,.p-krow8 .case-visual{grid-template-columns:minmax(0,1fr)}
+.time-visual .time-web-figure>.time-web-art,.fashion3d-visual figure>.art{height:auto;aspect-ratio:800/344;border:0}
+.case-visual.time-visual figure.time-web-figure>.time-web-art{height:auto;aspect-ratio:1042/463}
+.time-visual .time-web-art img,.fashion3d-visual figure>.art img{object-fit:contain;object-position:center}
 .contribution-grid{grid-template-columns:minmax(0,1fr)}
 .flow{grid-auto-flow:row}
 .stack section,.stack section:nth-child(n){grid-column:1/-1}

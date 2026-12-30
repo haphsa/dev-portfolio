@@ -26,7 +26,7 @@ export function ProjectsView({ current, select }: {current: string;select: (id: 
           <p className="lede">{p.overview}</p>
           {p.recognition && <p className="recognition"><b>Recognition</b>{p.recognition}</p>}
         </div>
-        <div className={`case-visual${p.id === 'timetrail' ? ' time-visual' : ''}${p.id === 'krow8' ? ' krow8-visual' : ''}`}>
+        <div className={`case-visual${p.id === 'timetrail' ? ' time-visual' : ''}${p.id === 'fashion3d' ? ' fashion3d-visual' : ''}${p.id === 'krow8' ? ' krow8-visual' : ''}`}>
           <figure className={p.id === 'timetrail' ? 'time-web-figure' : undefined}>
             {p.id === 'timetrail' ?
             <div className="art art-timetrail time-web-art">
@@ -42,14 +42,6 @@ export function ProjectsView({ current, select }: {current: string;select: (id: 
             <ProjectArt id={p.id} label />}
             <figcaption>{p.id === 'timetrail' ? 'TimeTrail web application' : p.id === 'fashion3d' ? 'Fashion3D demo animation' : 'Krow8 website demo'}</figcaption>
           </figure>
-          {p.id === 'fashion3d' && <figure className="second">
-            {p.id === 'fashion3d' ?
-            <div className="art art-fashion3d home-screen-art">
-              <img src={`${import.meta.env.BASE_URL}assets/fashion3dhomescreen.png`} alt="Fashion3D application home screen" loading="lazy" decoding="async" />
-            </div> :
-            <ProjectArt id={p.id} label />}
-            <figcaption>Fashion3D home screen</figcaption>
-          </figure>}
         </div>
         <section><h3 data-fuser-slot-id="section-title-9e00c1d6">Purpose</h3><p>{p.purpose}</p></section>
         <section>

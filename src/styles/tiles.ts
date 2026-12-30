@@ -5,7 +5,7 @@ export const tileCss = `
 .brand .sparkle{font-size:1.5em}
 .bar nav{display:flex;align-items:center;gap:3.4cqw}
 .hero-slash{position:absolute;left:10.5cqw;top:18cqh;font-size:clamp(11px,4cqh,18px)}
-.hero-title{position:absolute;left:10cqw;top:25cqh;font-family:var(--display);font-weight:500;font-size:min(10.6cqw,17.6cqh);line-height:.86;letter-spacing:-.035em;color:#cfcfd5;transform-origin:left center;transition:transform .45s var(--ease),color .3s;z-index:2}
+.hero-title{position:absolute;left:10cqw;top:25cqh;font-family:var(--display);font-weight:500;font-size:min(10.6cqw,17.6cqh);line-height:.86;letter-spacing:-.035em;color:#cfcfd5;text-transform:uppercase;transform-origin:left center;transition:transform .45s var(--ease),color .3s;z-index:2}
 .hero-title span{display:block;white-space:nowrap}
 .hero-copy{position:absolute;left:10.5cqw;top:59cqh;font-size:clamp(11px,min(2.1cqw,3.7cqh),17px);color:var(--silver)}
 .hero-copy::before{content:'';display:block;width:15cqw;height:1px;background:#66666f;margin-bottom:1em}
@@ -99,7 +99,7 @@ export const tileCss = `
 .compact .round{width:36px;height:36px}
 .compact .hero-slash{display:none}
 .compact .hero-title{left:5cqw;top:25cqh;font-size:min(13.5cqw,19cqh)}
-.compact .hero-copy{left:5cqw;top:64cqh;font-size:clamp(11px,3.1cqw,18px);max-width:62cqw}
+.compact .hero-copy{left:5cqw;top:56cqh;font-size:clamp(11px,3.1cqw,18px);max-width:62cqw}
 .compact .hero-copy::before{display:none}
 .compact .hero-copy p{margin-bottom:.8em}
 .compact .hero-star{left:66cqw;top:40cqh;width:min(32cqw,55cqh);height:min(32cqw,55cqh)}
